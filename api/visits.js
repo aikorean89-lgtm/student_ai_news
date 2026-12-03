@@ -20,8 +20,8 @@ function env(...ends) {
   }
   return '';
 }
-const URL_ = env('KV_REST_API_URL', 'UPSTASH_REDIS_REST_URL');
-const TOKEN = env('KV_REST_API_TOKEN', 'UPSTASH_REDIS_REST_TOKEN');
+const URL_ = process.env.TOKYO_KV_REST_API_URL || env('KV_REST_API_URL', 'UPSTASH_REDIS_REST_URL');
+const TOKEN = process.env.TOKYO_KV_REST_API_TOKEN || env('KV_REST_API_TOKEN', 'UPSTASH_REDIS_REST_TOKEN');
 
 function dayKST(offset = 0) {
   return new Date(Date.now() + 9 * 3600e3 - offset * 86400e3).toISOString().slice(0, 10).replace(/-/g, '');
