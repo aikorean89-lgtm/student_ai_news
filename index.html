@@ -361,6 +361,8 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em;back
 .ft{margin-top:84px;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink-2)}
 .ft .wrap{display:grid;gap:8px;padding-block:26px 44px}
 .ft__name{font-size:15px;font-weight:800;color:var(--ink)}
+.ft__copy{margin-top:6px;padding-top:12px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--ink-2)}
+.ft__copy a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 
 /* 알림·축하 창 */
 .toasts{position:fixed;left:50%;bottom:24px;z-index:100;display:flex;flex-direction:column;align-items:center;gap:8px;transform:translateX(-50%);pointer-events:none}
@@ -947,6 +949,11 @@ body::before{content:'';position:absolute;inset:0 0 auto 0;height:1100px;z-index
       <span class="sent">선생님은 기사마다 '학습지 인쇄'로 수업용 학습지를 뽑을 수 있어요.</span>
       <span class="sent">'AI 쉽게 읽기'와 'AI 문장 분석'은 AI가 만들어요.</span>
       <span class="sent">AI도 실수할 수 있으니 어른과 함께 이야기 나눠 보세요.</span>
+    </p>
+    <p class="ft__copy">
+      <span class="sent">© 2026 좋은탴</span>
+      <span class="sent">사이트 코드는 수업·연구 같은 비상업적 목적으로 자유롭게 쓸 수 있어요 (<a href="https://github.com/aikorean89-lgtm/student_ai_news/blob/main/LICENSE" target="_blank" rel="noopener">PolyForm Noncommercial 1.0.0</a>).</span>
+      <span class="sent">기사 원문의 저작권은 각 언론사에 있어요.</span>
     </p>
   </div>
 </footer>
