@@ -71,3 +71,14 @@ AI 기능은 서버 함수 `api/ai.js`가 Anthropic API를 대신 불러 줍니�
 - `CURATION.md` — 어린이 기사 고르기·쓰기 기준
 - `scripts/check-articles.mjs` — 기사 데이터 검사기
 - `api/ai.js` — AI 요청을 처리하는 Vercel 서버 함수
+
+## 라이선스
+
+- **코드**(index.html, api/, scripts/ 등): [PolyForm Noncommercial 1.0.0](LICENSE)
+  - 수업·연구 같은 비상업적 목적이라면 자유롭게 쓰고 고칠 수 있어요.
+  - 상업적 목적으로는 쓸 수 없어요.
+- **기사 내용**(data/articles.js, data/ai/): 라이선스 적용 대상이 아니에요.
+  - 원래 기사의 저작권은 각 언론사에 있어요.
+  - 모든 기사에 언론사 이름과 원문 링크를 적어 두었어요.
+
+자세한 내용은 [LICENSE](LICENSE) 파일을 확인해 주세요.
