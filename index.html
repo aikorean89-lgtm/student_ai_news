@@ -361,7 +361,11 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em;back
 .ft{margin-top:84px;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink-2)}
 .ft .wrap{display:grid;gap:8px;padding-block:26px 44px}
 .ft__name{font-size:15px;font-weight:800;color:var(--ink)}
-.ft__copy{margin-top:6px;padding-top:12px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--ink-2)}
+.ft__grid{display:grid;grid-template-columns:1fr auto;gap:12px 40px;padding-bottom:16px;border-bottom:1px dashed var(--line)}
+.ft__main{display:grid;gap:8px;justify-items:start;align-content:start}
+.ft__side{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:12px;text-align:right}
+.ft__copy{font-size:12.5px;color:var(--ink-2)}
+@media (max-width:1000px){.ft__grid{grid-template-columns:1fr}.ft__side{align-items:flex-start;text-align:left}}
 .ft__copy a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 
 /* 알림·축하 창 */
@@ -721,7 +725,6 @@ body::before{content:'';position:absolute;inset:0 0 auto 0;height:1100px;z-index
 .sq b{font-size:14px;font-weight:800;letter-spacing:-.02em;line-height:1.25;white-space:nowrap}
 .sq small{font-size:11.5px;font-weight:700;color:var(--main);white-space:nowrap}
 @media(hover:hover){.sq:hover{transform:translateY(-3px);border-color:var(--main)}.sq:hover .sq__i{background:var(--main);color:var(--on-main)}}
-.ft__top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px}
 .ft__by{font-size:13.5px;font-weight:700;color:var(--ink-2)}
 
 /* ---------- 기사 화면: 왼쪽 기사 + 오른쪽 학습 활동·AI 읽기 도우미 ---------- */
@@ -942,19 +945,26 @@ body::before{content:'';position:absolute;inset:0 0 auto 0;height:1100px;z-index
 
 <footer class="ft">
   <div class="wrap">
-    <p class="ft__top"><button type="button" class="ft__name" data-action="go-home">AI 어린이 뉴스 연구소</button><span class="ft__by">만든이: 교사 좋은탴</span></p>
-    <p>
-      <span class="sent">뉴스를 읽는 힘을 기르는 초등학생 학습 사이트예요.</span>
-      <span class="sent">기사는 실제 신문 기사를 어린이가 읽기 쉽게 짧게 정리한 글이고, 언론사·보도 날짜·원문 링크를 함께 적어 두었어요.</span>
-      <span class="sent">선생님은 기사마다 '학습지 인쇄'로 수업용 학습지를 뽑을 수 있어요.</span>
-      <span class="sent">'AI 쉽게 읽기'와 'AI 문장 분석'은 AI가 만들어요.</span>
-      <span class="sent">AI도 실수할 수 있으니 어른과 함께 이야기 나눠 보세요.</span>
-    </p>
-    <p class="ft__copy">
-      <span class="sent">© 2026 교사 좋은탴</span>
-      <span class="sent">사이트 코드는 수업·연구 같은 비상업적 목적으로 자유롭게 쓸 수 있어요 (<a href="https://github.com/aikorean89-lgtm/student_ai_news/blob/main/LICENSE" target="_blank" rel="noopener">PolyForm Noncommercial 1.0.0</a>).</span>
-      <span class="sent">기사 원문의 저작권은 각 언론사에 있어요.</span>
-    </p>
+    <div class="ft__grid">
+      <div class="ft__main">
+        <button type="button" class="ft__name" data-action="go-home">AI 어린이 뉴스 연구소</button>
+        <p>
+          <span class="sent">뉴스를 읽는 힘을 기르는 초등학생 학습 사이트예요.</span>
+          <span class="sent">기사는 실제 신문 기사를 어린이가 읽기 쉽게 짧게 정리한 글이고, 언론사·보도 날짜·원문 링크를 함께 적어 두었어요.</span>
+          <span class="sent">선생님은 기사마다 '학습지 인쇄'로 수업용 학습지를 뽑을 수 있어요.</span>
+          <span class="sent">'AI 쉽게 읽기'와 'AI 문장 분석'은 AI가 만들어요.</span>
+          <span class="sent">AI도 실수할 수 있으니 어른과 함께 이야기 나눠 보세요.</span>
+        </p>
+      </div>
+      <div class="ft__side">
+        <span class="ft__by">만든이: 교사 좋은탴</span>
+        <p class="ft__copy">
+          <span class="sent">© 2026 교사 좋은탴</span>
+          <span class="sent">사이트 코드는 수업·연구 같은 비상업적 목적으로 자유롭게 쓸 수 있어요 (<a href="https://github.com/aikorean89-lgtm/student_ai_news/blob/main/LICENSE" target="_blank" rel="noopener">PolyForm Noncommercial 1.0.0</a>).</span>
+          <span class="sent">기사 원문의 저작권은 각 언론사에 있어요.</span>
+        </p>
+      </div>
+    </div>
   </div>
 </footer>
 
