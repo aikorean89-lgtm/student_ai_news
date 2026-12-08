@@ -2,7 +2,7 @@
 
 초등학생(1~6학년)을 위한 AI 기반 어린이 뉴스 문해력 학습 웹앱입니다.
 
-- 사이트: https://student-ai-news.vercel.app
+- 사이트: https://어린이뉴스.com (예전 주소 https://student-ai-news.vercel.app 도 그대로 열려요)
 - `main` 브랜치에 push하면 Vercel이 자동으로 다시 배포합니다.
 
 ## 주요 기능
